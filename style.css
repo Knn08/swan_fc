@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f2f2f2;
+    font-family: sans-serif;
+    min-height: 100vh;
+    position: relative;
+}
+
+.container {
+    padding-top: 70px;
+    text-align: center;
+}
+
+/* カードエリア */
+.card-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.side-card {
+    width: 70px;
+    height: 180px;
+    background: #fafafa;
+    opacity: 0.6;
+}
+
+.profile-card {
+    width: 210px;
+    background: white;
+    padding: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.profile-image {
+    width: 115px;
+    height: 115px;
+    background: #bdbdbd;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.profile-card h2 {
+    margin-bottom: 6px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.description {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.tag-area {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.tag {
+    width: 42px;
+    height: 16px;
+    border-radius: 10px;
+    background: #bfe8ef;
+}
+
+.tag.long {
+    width: 45px;
+}
+
+/* テキスト */
+.guide-text {
+    font-size: 14px;
+    margin-bottom: 14px;
+    color: #333;
+}
+
+/* 診断ボタン */
+.diagnosis-btn {
+    width: 240px;
+    height: 58px;
+    border: none;
+    border-radius: 12px;
+    background: #bfe8ef;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* フローティングボタン */
+.floating-btn {
+    position: fixed;
+    right: 14px;
+    bottom: 80px;
+    width: 42px;
+    height: 42px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 50%;
+}
+
+/* ナビゲーション */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 68px;
+    background: #c7e7ef;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-item {
+    color: #333;
+}
+
+.nav-item .material-symbols-outlined {
+    font-size: 32px;
+}
+
+.active {
+    color: #666;
+}
