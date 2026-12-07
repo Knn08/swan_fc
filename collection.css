@@ -10,6 +10,12 @@ body {
     min-height: 100vh;
 }
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
 .collection-container {
     padding: 40px 20px 120px;
 }
@@ -57,4 +63,21 @@ body {
 
 .nav-item.active {
     color: #666;
+}
+
+.card {
+    width: 140px;
+    height: 110px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 18px;
+
+    /* 追加 */
+    text-decoration: none;
+    color: black;
 }

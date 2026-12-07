@@ -1,0 +1,128 @@
+body{
+    margin:0;
+    background:#f2f2f2;
+    font-family:sans-serif;
+    padding-bottom:90px;
+}
+
+.page-header {
+    height: 70px;
+    background: #c7e7ef;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page-header h1 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.penlight-area{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.penlight-area img{
+    width:80%;
+    max-width:280px;
+}
+
+.color-area{
+    margin-top:25px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+
+    justify-items:center;
+}
+
+.color-btn{
+    width:48px;
+    height:48px;
+
+    border:none;
+    border-radius:50%;
+
+    cursor:pointer;
+}
+
+.yellow{
+    background:#e8ec8f;
+}
+
+.mint{
+    background:#d6f4f1;
+}
+
+.pink{
+    background:#efc4f3;
+}
+
+.green{
+    background:#98efbe;
+}
+
+.blue{
+    background:#b7d5f7;
+}
+
+.connect-status{
+    text-align:center;
+    margin-top:20px;
+    font-size:15px;
+}
+
+.button-area{
+    display:flex;
+    justify-content:center;
+
+    gap:20px;
+    margin-top:20px;
+}
+
+.action-btn{
+    width:90px;
+    height:38px;
+
+    border:none;
+    border-radius:5px;
+
+    background:#c7e7ef;
+}
+
+.bottom-nav{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: #c7e7ef;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.nav-item{
+    flex: 1;
+
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: #333;
+    font-size: 24px;
+}
+
+.nav-item.active{
+    color: #666;
+}
