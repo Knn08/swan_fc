@@ -109,24 +109,24 @@ a {
 }
 
 .spot-toreka{
-  top: 22%;
+  top: 28%;
   left: 50%;
   transform: translateX(-50%);
 }
 
 .spot-comic{
-  top: 28%;
+  top: 33%;
   left: 16%;
 }
 
 .spot-diary{
-  top: 43%;
-  left: 15%;
+  top: 47%;
+  left: 13%;
 }
 
 .spot-newyear{
-  top: 38%;
-  right: 12%;
+  top: 45%;
+  right: 10%;
 }
 
 .spot-birthday{
@@ -135,10 +135,21 @@ a {
 }
 
 .spot{
-  background: rgba(255,255,255,.75);
-  backdrop-filter: blur(8px);
+  position: absolute;
 
-  border: 2px solid rgba(255,255,255,.4);
+  background: rgba(255,255,255,.5);
+  backdrop-filter: blur(10px);
 
-  font-size: 15px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.2);
+
+  padding: 12px 22px;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  color: #4f6073;
+
+  box-shadow:
+    0 4px 12px rgba(0,0,0,.08);
 }
