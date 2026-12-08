@@ -169,3 +169,23 @@ body {
     display: block;
     text-decoration: none;
 }
+
+.diagnosis-btn {
+    width: 240px;
+    height: 58px;
+
+    background: #bfe8ef;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto; /* ← これが重要 */
+
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}

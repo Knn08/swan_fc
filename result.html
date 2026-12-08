@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>診断結果</title>
+
+    <link rel="stylesheet" href="diagnosis.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>推しスワン診断</h1>
+    </header>
+
+    <main class="main">
+
+        <div class="question-box">
+            あなたにぴったりのメンバーは...
+        </div>
+
+        <div class="result-box">
+            <span id="result"></span>
+        </div>
+
+    </main>
+
+    <a href="index.html" class="close-btn">
+        ×
+    </a>
+
+    <script>
+
+        const result =
+            localStorage.getItem("swanResult");
+
+        document.getElementById("result").textContent =
+            result || "スワンピンク";
+
+    </script>
+
+</body>
+</html>
