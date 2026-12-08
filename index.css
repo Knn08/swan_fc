@@ -17,27 +17,34 @@ body {
 }
 
 /* カードエリア */
-.card-section {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 30px;
+.card-section{
+  display:flex;
+  gap:20px;
+
+  overflow-x:auto;
+  overflow-y:hidden;
+
+  padding:0 20px 20px;
+
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
 }
 
-.side-card {
-    width: 70px;
-    height: 180px;
-    background: #fafafa;
-    opacity: 0.6;
+.card-section::-webkit-scrollbar{
+  display:none;
 }
 
-.profile-card {
-    width: 210px;
-    background: white;
-    padding: 16px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+.profile-card{
+  flex:0 0 80%;
+
+  background:white;
+  padding:16px;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+  scroll-snap-align:center;
 }
+
 
 .profile-image {
     width: 115px;
