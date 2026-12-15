@@ -37,28 +37,51 @@ body{
 
 .gallery-card{
   height:165px;
-  background:#fff;
-  position:relative;
+  position: relative;
+  background:#f2f2f2;
 
-  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  border-radius: 18px;
+  border: none;
+
+  box-shadow:
+    6px 6px 12px #d1d1d1,
+    -6px -6px 12px #ffffff;
+
+  transition: all 0.2s ease;
 }
 
 .heart{
-  position:absolute;
-  bottom:8px;
-  right:8px;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  background: #f2f2f2;
+  border: none;
+  border-radius: 50%;
 
-  width:24px;
-  height:24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-  border:1px solid red;
-  border-radius:50%;
+  font-size: 24px;
+  color: #e8a3b5;
 
-  background:#fff;
-  color:red;
+  box-shadow:
+    3px 3px 6px #d1d1d1,
+    -3px -3px 6px #ffffff;
 
-  cursor:pointer;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
 }
+
+.heart:active {
+  box-shadow:
+    inset 2px 2px 5px #d1d1d1,
+    inset -2px -2px 5px #ffffff;
+}
+
 
 .tab-area{
   position:fixed;
@@ -69,22 +92,37 @@ body{
   height:50px;
 
   display:flex;
+  justify-content: center;
+  align-items: center;
+  
+  gap: 20px;
+
+  z-index: 100;
 }
 
 .tab{
-  flex:1;
+  background: #f2f2f2;
+  border: none;
+  border-radius: 12px;
 
-  border:none;
+  padding: 12px 20px;
 
-  background:#ffffff;
+  color: #46576b;
+  font-size: 15px;
 
-  font-size:14px;
-  cursor:pointer;
+  box-shadow:
+    4px 4px 8px #d1d1d1,
+    -4px -4px 8px #ffffff;
+
+  cursor: pointer;
 }
 
 .tab.active{
-  background:#f5f5f5;
-  font-weight:bold;
+ background: #c7e7ef;
+
+  box-shadow:
+    inset 3px 3px 6px #a8cbd4,
+    inset -3px -3px 6px #ffffff;
 }
 
 .bottom-nav{
@@ -106,4 +144,18 @@ body{
   text-decoration:none;
   color:#333;
   font-size:26px;
+}
+
+/* オキニ登録済み */
+.heart.is-favorite {
+  color: #f05268;
+}
+
+/* ハートを押したとき */
+.heart:active {
+  box-shadow:
+    inset 2px 2px 5px #d1d1d1,
+    inset -2px -2px 5px #ffffff;
+
+  transform: scale(0.9);
 }
