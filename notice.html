@@ -1,46 +1,51 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プレゼントボックス</title>
-    <link rel="stylesheet" href="notice.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プレゼントボックス</title>
+  <link rel="stylesheet" href="notice.css">
 </head>
+
 <body>
 
-    <header class="header">
-        <h1>プレゼントボックス</h1>
-    </header>
+  <header class="header">
+    <h1>プレゼントボックス</h1>
+  </header>
 
-    <main class="content">
+  <main class="content">
 
-        <div class="message-card">
-            <div class="avatar">顔写真</div>
-            <div class="message-text">
-                ○○からメッセージカードが届きました！
-            </div>
-        </div>
+    <!-- 未読 -->
+    <section class="notice-page active" id="unreadPage">
+      <div class="message-list" id="unreadList"></div>
+    </section>
 
-        <div class="message-card">
-            <div class="avatar"></div>
-        </div>
+    <!-- 履歴 -->
+    <section class="notice-page" id="historyPage">
+      <div class="message-list" id="historyList"></div>
+    </section>
 
-        <div class="message-card">
-            <div class="avatar"></div>
-        </div>
+  </main>
 
-        <div class="message-card">
-            <div class="avatar"></div>
-        </div>
+  <!-- 未読・履歴タブ -->
+  <div class="tabs">
 
-        <div class="tabs">
-            <button class="tab active">未読</button>
-            <button class="tab">履歴</button>
-        </div>
+    <button class="tab active" id="unreadTab">
+      未読
+    </button>
 
-    </main>
+    <button class="tab" id="historyTab">
+      履歴
+    </button>
 
-    <a href="index.html" class="close-btn">×</a>
+  </div>
+
+  <!-- 閉じるボタン -->
+  <a href="index.html" class="close-btn" aria-label="閉じる">
+    ×
+  </a>
+
+  <script src="notice.js"></script>
 
 </body>
 </html>
