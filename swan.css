@@ -30,21 +30,26 @@ body{
     max-width:280px;
 }
 
-.color-area{
-  margin: 25px auto 0;
+.color-area {
+  margin: 30px auto 0;
 
   display: flex;
   flex-wrap: wrap;
 
   justify-content: center;
-  gap: 20px;
 
-  width: 184px;
+  column-gap: 20px;
+  row-gap: 25px;
+
+  width: 100%;
+  max-width: 360px;
+
+  padding: 0 10px;
 }
 
-.color-btn{
-  width: 48px;
-  height: 48px;
+.color-btn {
+  width: 70px;
+  height: 70px;
 
   flex-shrink: 0;
 
@@ -53,6 +58,7 @@ body{
 
   cursor: pointer;
 }
+
 
 .yellow{
     background:#e8ec8f;
