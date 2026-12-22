@@ -201,3 +201,55 @@ a{
   height: 30px;
   object-fit: contain;
 }
+
+/* X投稿エリア */
+
+.share-area {
+    text-align: center;
+    margin-bottom: 35px;
+    padding: 20px;
+}
+
+.share-text {
+    font-size: 13px;
+    color: #46576b;
+    margin-bottom: 15px;
+}
+
+/* X投稿ボタン */
+
+.post-to-x {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 90%;
+    max-width: 300px;
+    height: 55px;
+
+    margin: 0 auto;
+
+    background: #c7e7ef;
+    color: #46576b;
+
+    border-radius: 16px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    box-shadow:
+        6px 6px 12px #c5c5c5,
+        -6px -6px 12px #ffffff;
+
+    transition: all 0.2s ease;
+}
+
+/* 押したとき */
+
+.post-to-x:active {
+    box-shadow:
+        inset 4px 4px 8px #a8cbd4,
+        inset -4px -4px 8px #ffffff;
+
+    transform: scale(0.98);
+}

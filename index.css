@@ -142,6 +142,11 @@ body {
     box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
+/* FC入会ボタン */
+.fc-btn {
+  margin-top: 15px;
+}
+
 /* フローティングボタン */
 .floating-btn {
     position: fixed;
@@ -236,4 +241,17 @@ body {
     inset -4px -4px 8px #ffffff;
 
   transform: scale(0.98);
+}
+
+/* フローティングボタン内のメールアイコン */
+.floating-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floating-btn img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
 }
