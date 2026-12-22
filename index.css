@@ -39,17 +39,13 @@ body {
 .profile-card {
   flex: 0 0 90%;
   min-height: 480px;
+  padding: 30px 24px;
+  box-sizing: border-box;
 
-  background: #f2f2f2;
-  padding: 24px;
-
-  border-radius: 25px;
-
-  box-shadow: 
-    8px 8px 16px #d1d1d1,
-    -8px -8px 16px #ffffff;
-
-  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .profile-image {
@@ -94,22 +90,31 @@ body {
     margin-bottom: 12px;
 }
 
+/* 特徴タグ */
 .tag-area {
     display: flex;
     justify-content: center;
-    gap: 12px;
-    margin-bottom: 10px;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 20px;
+    flex-wrap: nowrap;
 }
 
 .tag {
-    width: 42px;
-    height: 16px;
-    border-radius: 10px;
-    background: #bfe8ef;
-}
+    flex: 1;
+    min-width: 0;
 
-.tag.long {
-    width: 45px;
+    padding: 9px 3px;
+
+    border-radius: 20px;
+    background: #bfe8ef;
+
+    color: #46576b;
+    font-size: 11px;
+    font-weight: 500;
+
+    white-space: nowrap;
 }
 
 /* テキスト */
