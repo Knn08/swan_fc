@@ -38,22 +38,25 @@ body {
 
 .profile-card {
   flex: 0 0 90%;
-  min-height: 480px;
-  padding: 30px 24px;
-  box-sizing: border-box;
+  min-height: 390px;
 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  background: #f2f2f2;
+  padding: 20px;
+
+  border-radius: 25px;
+
+  box-shadow: 
+    8px 8px 16px #d1d1d1,
+    -8px -8px 16px #ffffff;
+
+  scroll-snap-align: center;
 }
 
 .profile-image {
-  width: 150px;
-  height: 150px;
-
+  width: 130px;
+  height: 130px;
   border-radius: 50%;
-  margin: 0 auto 24px;
+  margin: 0 auto 16px;
 
   background: #f2f2f2;
 
@@ -97,7 +100,7 @@ body {
     align-items: center;
     gap: 8px;
 
-    margin-top: 20px;
+    margin-top: 14px;
     flex-wrap: nowrap;
 }
 
