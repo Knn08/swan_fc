@@ -157,7 +157,6 @@ body{
 
 .nav-item{
     flex: 1;
-
     height: 100%;
 
     display: flex;
@@ -165,10 +164,10 @@ body{
     align-items: center;
 
     text-decoration: none;
-    color: #333;
-    font-size: 24px;
 }
 
-.nav-item.active{
-    color: #666;
+.nav-item img{
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
 }
